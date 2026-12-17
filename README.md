@@ -37,27 +37,15 @@ A wiki for phpBB with version history, side-by-side compare, and a moderation qu
 
 ## Screenshots
 
-| Overview | Article |
-|---|---|
-| [![Wiki overview page](docs/images/wiki-overview.png)](docs/images/wiki-overview.png) | [![Article view](docs/images/wiki-article-view.png)](docs/images/wiki-article-view.png) |
+<a href="docs/images/screenshots/wiki-overview.png"><img src="docs/images/screenshots/wiki-overview.png" alt="Wiki overview page" width="640" height="722"></a>
 
-| Editing | Pending review |
-|---|---|
-| [![Edit form](docs/images/wiki-edit.png)](docs/images/wiki-edit.png) | [![Pending articles awaiting approval](docs/images/wiki-pending-articles.png)](docs/images/wiki-pending-articles.png) |
+<a href="docs/images/screenshots/wiki-article-view.png"><img src="docs/images/screenshots/wiki-article-view.png" alt="Article view" width="640" height="450"></a>
 
-Comparing the live version with a pending edit shows, in the readable view,
-what the edit changes, with buttons to approve or disapprove it:
+<a href="docs/images/screenshots/wiki-compare.png"><img src="docs/images/screenshots/wiki-compare.png" alt="Readable compare of a pending edit, with approve and disapprove buttons" width="640" height="450"></a>
 
-[![Readable compare of a pending edit, with approve and disapprove buttons](docs/images/wiki-compare.png)](docs/images/wiki-compare.png)
+<a href="docs/images/screenshots/wiki-infobox-navbox.png"><img src="docs/images/screenshots/wiki-infobox-navbox.png" alt="An article with an infobox, a centred line and a navbox" width="640" height="454"></a>
 
-The version history page has a Restore link for each older version, and a
-"Moderator controls" dropdown for taking an article offline, moving it to a new
-name, or deleting it entirely:
-
-[![Version history with Restore links, and the moderator controls: set article inactive, move article, delete article](docs/images/wiki-moderator-controls.png)](docs/images/wiki-moderator-controls.png)
-
-More screenshots, including the templates and categories pages and the move
-form, are on the [Screenshots](https://github.com/phpbbmodders/phpbb-ext-wiki/wiki/Screenshots) wiki page.
+More, with captions: [all screenshots](docs/images/screenshots/README.md).
 
 ## Templates
 
@@ -184,9 +172,9 @@ Below each article, **What links here** lists the other articles whose current v
 
 <table>
   <tr>
-    <td align="center"><a href="docs/images/wiki-article-links.png"><img src="docs/images/wiki-article-links.png" width="420" alt="An article with links to other articles; links to articles that don't exist yet are red"></a><br>Links, with missing articles in red</td>
-    <td align="center"><a href="docs/images/wiki-what-links-here.png"><img src="docs/images/wiki-what-links-here.png" width="280" alt="An article with its What links here list"></a><br>What links here</td>
-    <td align="center"><a href="docs/images/wiki-link-button.png"><img src="docs/images/wiki-link-button.png" width="280" alt="The Wiki link button in the editor toolbar, outlined"></a><br>The editor button (outlined)</td>
+    <td align="center"><a href="docs/images/screenshots/wiki-article-links.png"><img src="docs/images/screenshots/wiki-article-links.png" width="420" alt="An article with links to other articles; links to articles that don't exist yet are red"></a><br>Links, with missing articles in red</td>
+    <td align="center"><a href="docs/images/screenshots/wiki-what-links-here.png"><img src="docs/images/screenshots/wiki-what-links-here.png" width="280" alt="An article with its What links here list"></a><br>What links here</td>
+    <td align="center"><a href="docs/images/screenshots/wiki-link-button.png"><img src="docs/images/screenshots/wiki-link-button.png" width="280" alt="The Wiki link button in the editor toolbar, outlined"></a><br>The editor button (outlined)</td>
   </tr>
 </table>
 
